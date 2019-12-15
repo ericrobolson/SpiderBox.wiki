@@ -1,6 +1,5 @@
 Example layout:
-https://www.gamecrate.com/sites/default/files/field/image/SmashBoxHeader.jpg
-
+![](https://www.gamecrate.com/sites/default/files/field/image/SmashBoxHeader.jpg)
 Buttons:
 4x Yellow colored buttons of choice for C-stick (Sanwa OBSN 24mm screws)
 4x Red colored buttons of choice for analog (Sanwa OBSN 24mm screws)
