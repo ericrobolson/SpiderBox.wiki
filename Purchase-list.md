@@ -9,3 +9,12 @@ Buttons:
 
 Total: 
 24 buttons
+
+
+First build:
+4x yellows for cstick
+4x reds for analog
+4x blues for dpad
+4x oranges for additional buttons
+1x red for 'b' action
+1x green for 'a' action
